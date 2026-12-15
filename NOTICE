@@ -1,0 +1,16 @@
+ZANR, case organiser for litigants in person
+Copyright 2026 59w6mfcn7w-bit
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The ZANR name and the ZANR logos (the brush-stroke Z mark and the teal roundel)
+are not licensed under the Apache License. As section 6 of the License states,
+it grants no permission to use them, except as reasonable and customary use in
+describing the origin of the work.
+
+The page zanr.html bundles two typefaces, each under the SIL Open Font License,
+Version 1.1:
+  Source Serif 4, copyright 2014-2021 Adobe Systems Incorporated, with Reserved
+  Font Name 'Source' (licenses/OFL-Source-Serif-4.txt)
+  JetBrains Mono, copyright 2020 The JetBrains Mono Project Authors
+  (licenses/OFL-JetBrains-Mono.txt)
